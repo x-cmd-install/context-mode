@@ -1,0 +1,143 @@
+about:
+  description: "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
+  license: NOASSERTION
+  homepage: https://contextmode.ai
+  head: d5ff811
+  archived: false
+  latestVersion: "v2.2.9"
+  latestRelease: "v2.2.9"
+  latestPrerelease: "v2.0.0-next.40"
+  collectedAt: 2026-12-08T10:11:02Z
+timeline:
+  created: 2026-02-23
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-08
+  lastRelease: 2026-12-08
+  lastPrerelease: 2026-11-04
+popularity:
+  star: 35095
+  watcher: 114
+  fork: 2424
+  release: 251
+  contributor: 113
+  pullRequest: 0
+  issue: 760
+language:
+  JavaScript: 10612130
+  TypeScript: 1503255
+  HTML: 487085
+  Python: 1804
+totalBytes: 12604274
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 15
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 117
+    openIssue: 9
+    commit: 304
+  last60d:
+    since: 2026-10-09
+    release: 56
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 157
+    openIssue: 12
+    commit: 2455
+  last90d:
+    since: 2026-09-09
+    release: 56
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 217
+    openIssue: 12
+    commit: 2503
+  last180d:
+    since: 2026-06-11
+    release: 63
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 381
+    openIssue: 12
+    commit: 2725
+  last360d:
+    since: 2025-12-13
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 748
+    openIssue: 12
+    commit: 4515
+  last720d:
+    since: 2024-12-18
+    release: 100
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 748
+    openIssue: 12
+    commit: 4888
+total:
+  release: 251
+  mergedPR: 0
+  openPR: 0
+  closedIssue: 748
+  openIssue: 12
+  commit: 4888
+---
+path: /home/runner/.x-repo/github.com/mksglu/context-mode
+collectedAt: 2026-12-08T10:11:28Z
+loc:
+  JavaScript:
+    code: 235067
+    comments: 9015
+    blanks: 6248
+    files: 195
+  Json:
+    code: 93733
+    comments: 0
+    blanks: 64
+    files: 254
+  TypeScript:
+    code: 22266
+    comments: 4100
+    blanks: 2166
+    files: 131
+  Html:
+    code: 8518
+    comments: 77
+    blanks: 714
+    files: 16
+  Python:
+    code: 52
+    comments: 2
+    blanks: 1
+    files: 1
+  Css:
+    code: 34
+    comments: 2
+    blanks: 0
+    files: 1
+  Svg:
+    code: 10
+    comments: 6
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 17072
+    blanks: 5482
+    files: 160
+  Text:
+    code: 0
+    comments: 11861
+    blanks: 1268
+    files: 34
+total:
+  code: 361812
+  comments: 42272
+  blanks: 16232
+  files: 794
+---
+
+---
