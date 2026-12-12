@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/mksglu/context-mode/releases/476567650",
-  "assets_url": "https://api.github.com/repos/mksglu/context-mode/releases/476567650/assets",
-  "upload_url": "https://uploads.github.com/repos/mksglu/context-mode/releases/476567650/assets{?name,label}",
-  "html_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.12",
-  "id": 476567650,
+  "url": "https://api.github.com/repos/mksglu/context-mode/releases/478790932",
+  "assets_url": "https://api.github.com/repos/mksglu/context-mode/releases/478790932/assets",
+  "upload_url": "https://uploads.github.com/repos/mksglu/context-mode/releases/478790932/assets{?name,label}",
+  "html_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.14",
+  "id": 478790932,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORWiFDM4cZ9hi",
-  "tag_name": "v2.2.12",
+  "node_id": "RE_kwDORWiFDM4cicUU",
+  "tag_name": "v2.2.14",
   "target_commitish": "main",
-  "name": "v2.2.12",
+  "name": "v2.2.14",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-10T11:27:50Z",
-  "updated_at": "2026-12-10T11:28:12Z",
-  "published_at": "2026-12-10T11:28:12Z",
+  "created_at": "2026-12-11T20:19:09Z",
+  "updated_at": "2026-12-11T20:19:33Z",
+  "published_at": "2026-12-11T20:19:33Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/mksglu/context-mode/releases/assets/860070883",
-      "id": 860070883,
-      "node_id": "RA_kwDORWiFDM4zQ6Pj",
+      "url": "https://api.github.com/repos/mksglu/context-mode/releases/assets/867084735",
+      "id": 867084735,
+      "node_id": "RA_kwDORWiFDM4zrqm_",
       "name": "context-mode.tar.gz",
       "label": "",
       "uploader": {
@@ -65,27 +65,15 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 1592382,
-      "digest": "sha256:7f3bf7064f717333ebda319ed21c43dd92afdd4dd76a1777594f76858d6e84d4",
-      "download_count": 190,
-      "created_at": "2026-12-10T11:28:11Z",
-      "updated_at": "2026-12-10T11:28:12Z",
-      "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.12/context-mode.tar.gz"
+      "size": 1596301,
+      "digest": "sha256:70c69c6e4a090c5b9a79f7f68f5dbf846e3b605366ca34cd77b28c141d63dfcb",
+      "download_count": 131,
+      "created_at": "2026-12-11T20:19:32Z",
+      "updated_at": "2026-12-11T20:19:32Z",
+      "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.14/context-mode.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.12",
-  "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.12",
-  "body": "### Fixes\n- fix: codex and gemini that cannot start are SKIPPED with the native reinstall line (#1475)\n- fix: a slow pi list keeps a good install; pi remove gets the install budget (#1476)\n- fix: the replace handle line says Call before the call and ends on it (#1474)\n- fix: search.mjs twin read-back reads in order, marks the lost bet, and passes whole (#1466)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the one-time hook trust step | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update` |\n| OMP | npm | `omp plugin upgrade context-mode` |",
-  "reactions": {
-    "url": "https://api.github.com/repos/mksglu/context-mode/releases/476567650/reactions",
-    "total_count": 4,
-    "+1": 0,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 4,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.14",
+  "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.14",
+  "body": "### Fixes\n- fix: README stays at the 700-line cap with the OpenCode 1.19 lines (#1482)\n- fix: a qwen list killed at the budget reads the link record on disk (r129)\n- fix: OpenCode 1.19 install, update and remove lines in README, ctx_upgrade and doctor (#1482)\n- fix: compact state read uses a narrow index and fetches keys only for rendered rows (#1457)\n- fix: doctor names the Codex re-approval after each plugin update (#1483)\n- fix: GP9 exit path does no SQLite work, one output is one write (D-WIN-EXIT-1)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |"
 }
