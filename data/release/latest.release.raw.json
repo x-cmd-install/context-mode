@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/mksglu/context-mode/releases/479868019",
-  "assets_url": "https://api.github.com/repos/mksglu/context-mode/releases/479868019/assets",
-  "upload_url": "https://uploads.github.com/repos/mksglu/context-mode/releases/479868019/assets{?name,label}",
-  "html_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.17",
-  "id": 479868019,
+  "url": "https://api.github.com/repos/mksglu/context-mode/releases/480832040",
+  "assets_url": "https://api.github.com/repos/mksglu/context-mode/releases/480832040/assets",
+  "upload_url": "https://uploads.github.com/repos/mksglu/context-mode/releases/480832040/assets{?name,label}",
+  "html_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.20",
+  "id": 480832040,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORWiFDM4cmjRz",
-  "tag_name": "v2.2.17",
+  "node_id": "RE_kwDORWiFDM4cqOoo",
+  "tag_name": "v2.2.20",
   "target_commitish": "main",
-  "name": "v2.2.17",
+  "name": "v2.2.20",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-12T21:53:38Z",
-  "updated_at": "2026-12-12T21:53:57Z",
-  "published_at": "2026-12-12T21:53:57Z",
+  "created_at": "2026-12-13T21:39:24Z",
+  "updated_at": "2026-12-13T21:39:42Z",
+  "published_at": "2026-12-13T21:39:42Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/mksglu/context-mode/releases/assets/871929452",
-      "id": 871929452,
-      "node_id": "RA_kwDORWiFDM4z-JZs",
+      "url": "https://api.github.com/repos/mksglu/context-mode/releases/assets/876523493",
+      "id": 876523493,
+      "node_id": "RA_kwDORWiFDM40Pq_l",
       "name": "context-mode.tar.gz",
       "label": "",
       "uploader": {
@@ -65,27 +65,15 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 1602301,
-      "digest": "sha256:de12cc01b219620b6ca8b7c595b05cabd10d164f184905427d2737d64df5eee7",
-      "download_count": 153,
-      "created_at": "2026-12-12T21:53:56Z",
-      "updated_at": "2026-12-12T21:53:57Z",
-      "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.17/context-mode.tar.gz"
+      "size": 1612887,
+      "digest": "sha256:07c91d108f4d7d4ae5454545bce6674349c5ee041c06ef569636d6d885e8380e",
+      "download_count": 203,
+      "created_at": "2026-12-13T21:39:41Z",
+      "updated_at": "2026-12-13T21:39:42Z",
+      "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.20/context-mode.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.17",
-  "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.17",
-  "body": "### Fixes\n- fix: OpenCode 1.19 bare native entry loads once, doctor tells the truth (#1494)\n- fix: ctx_execute(file=) and ctx_index read the Claude Code s/<12 digits>/scratchpad (#1491)\n- fix: a handle acts on that one source in ctx_purge, JSON rows, timeline and the position listing (#1493)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |",
-  "reactions": {
-    "url": "https://api.github.com/repos/mksglu/context-mode/releases/479868019/reactions",
-    "total_count": 5,
-    "+1": 0,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 5,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.20",
+  "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.20",
+  "body": "### Fixes\n- fix: the dead-project sweep reads other stores as they are and keeps stores in use by file time (#1457)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |"
 }
