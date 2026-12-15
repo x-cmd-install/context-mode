@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1612887,
       "digest": "sha256:07c91d108f4d7d4ae5454545bce6674349c5ee041c06ef569636d6d885e8380e",
-      "download_count": 203,
+      "download_count": 499,
       "created_at": "2026-12-13T21:39:41Z",
       "updated_at": "2026-12-13T21:39:42Z",
       "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.20/context-mode.tar.gz"
@@ -75,5 +75,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.20",
   "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.20",
-  "body": "### Fixes\n- fix: the dead-project sweep reads other stores as they are and keeps stores in use by file time (#1457)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |"
+  "body": "### Fixes\n- fix: the dead-project sweep reads other stores as they are and keeps stores in use by file time (#1457)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |",
+  "reactions": {
+    "url": "https://api.github.com/repos/mksglu/context-mode/releases/480832040/reactions",
+    "total_count": 5,
+    "+1": 3,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 2,
+    "eyes": 0
+  }
 }
