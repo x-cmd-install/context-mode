@@ -14,13 +14,13 @@ x install context-mode
 
 ## Code insight
 
-Total: **366,363** lines of code across **603** files in the top 5 languages.
+Total: **368,249** lines of code across **606** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 240,745 | 9,535 | 6,458 | 199 |
-| Json | 93,779 | 0 | 64 | 254 |
-| TypeScript | 23,225 | 4,454 | 2,241 | 133 |
+| JavaScript | 241,998 | 9,698 | 6,514 | 199 |
+| Json | 93,789 | 0 | 64 | 254 |
+| TypeScript | 23,848 | 4,644 | 2,290 | 136 |
 | Html | 8,518 | 77 | 714 | 16 |
 | Python | 52 | 2 | 1 | 1 |
 
@@ -33,27 +33,27 @@ Total: **366,363** lines of code across **603** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.2.20` (2026-12-13)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 39,917 · **Forks**: 2,827 · **Open issues**: 810 · **Contributors**: 114
+- **Stars**: 41,034 · **Forks**: 2,717 · **Open issues**: 835 · **Contributors**: 114
 
 ## Totals (cumulative)
 
-- **Releases**: 262 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 782 · **Open issues**: 28 · **Commits**: 5015
+- **Releases**: 262 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 784 · **Open issues**: 51 · **Commits**: 5069
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 21 | 0 | 0 | 112 | 25 | 296 |
-| last60d | 2026-10-15 | 67 | 0 | 0 | 189 | 28 | 1818 |
-| 90d | 2026-09-15 | 67 | 0 | 0 | 243 | 28 | 2621 |
-| last180d | 2026-06-17 | 74 | 0 | 0 | 406 | 28 | 2799 |
-| 360d | 2025-12-19 | 100 | 0 | 0 | 782 | 28 | 4642 |
-| last720d | 2024-12-24 | 100 | 0 | 0 | 782 | 28 | 5015 |
+| 30d | 2026-11-15 | 20 | 0 | 0 | 107 | 47 | 350 |
+| last60d | 2026-10-16 | 67 | 0 | 0 | 191 | 51 | 1872 |
+| 90d | 2026-09-16 | 67 | 0 | 0 | 244 | 51 | 2675 |
+| last180d | 2026-06-18 | 74 | 0 | 0 | 406 | 51 | 2853 |
+| 360d | 2025-12-20 | 100 | 0 | 0 | 784 | 51 | 4696 |
+| last720d | 2024-12-25 | 100 | 0 | 0 | 784 | 51 | 5069 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for context-mode lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T12:58:04Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T18:52:22Z._
