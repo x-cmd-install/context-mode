@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1638257,
       "digest": "sha256:278e2252307b443de5c38587fc140501ebaa210c91d4f6988b82ae3d70afedee",
-      "download_count": 34,
+      "download_count": 239,
       "created_at": "2026-12-18T22:09:25Z",
       "updated_at": "2026-12-18T22:09:26Z",
       "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.22/context-mode.tar.gz"
@@ -75,5 +75,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.22",
   "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.22",
-  "body": "### Fixes\n- fix: with a live owner, retention still ages out and caps the rows of sessions no live host works in (#1559)\n- fix: a Pi or OMP host that refuses the ctx tools gets its output whole and its calls run, and the refusal is logged (#1558)\n- fix: setup --remove undoes only the hooks key setup changed, so the Gateway keys added later in settings.json stay\n- fix: ctx_stats footer opens the plugin page (/engine), README frames the Gateway command for agents (D-OSS-GW-LINK-1)\n- fix: doctor names Antigravity when it spawns the global server in its plugin dir, no Gemini CLI D3 FAIL (#1556)\n- fix: an opencode exe Windows cannot run is SKIPPED with the reinstall of its own package, not a setup FAIL rolled back (#1557)\n- fix: D3 owns a claude-code exec-form hook entry, command node plus args, as Claude Code runs it (#1555)\n- fix: a Bash command over 256 B keeps its output lines in the replace stub; the handle line names the ordered read (#1553)\n- fix: a codex that cannot load its own config.toml is SKIPPED with codex's cause line, not a setup FAIL rolled back (#1551)\n- fix: typo correction counts code points, so a one-letter typo in a word outside the BMP finds its chunk (#1554)\n- fix: the release comment on an OpenCode issue names the 1.19 update line, and a setup report title names its agent (#1549)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |"
+  "body": "### Fixes\n- fix: with a live owner, retention still ages out and caps the rows of sessions no live host works in (#1559)\n- fix: a Pi or OMP host that refuses the ctx tools gets its output whole and its calls run, and the refusal is logged (#1558)\n- fix: setup --remove undoes only the hooks key setup changed, so the Gateway keys added later in settings.json stay\n- fix: ctx_stats footer opens the plugin page (/engine), README frames the Gateway command for agents (D-OSS-GW-LINK-1)\n- fix: doctor names Antigravity when it spawns the global server in its plugin dir, no Gemini CLI D3 FAIL (#1556)\n- fix: an opencode exe Windows cannot run is SKIPPED with the reinstall of its own package, not a setup FAIL rolled back (#1557)\n- fix: D3 owns a claude-code exec-form hook entry, command node plus args, as Claude Code runs it (#1555)\n- fix: a Bash command over 256 B keeps its output lines in the replace stub; the handle line names the ordered read (#1553)\n- fix: a codex that cannot load its own config.toml is SKIPPED with codex's cause line, not a setup FAIL rolled back (#1551)\n- fix: typo correction counts code points, so a one-letter typo in a word outside the BMP finds its chunk (#1554)\n- fix: the release comment on an OpenCode issue names the 1.19 update line, and a setup report title names its agent (#1549)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |",
+  "reactions": {
+    "url": "https://api.github.com/repos/mksglu/context-mode/releases/488532909/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
