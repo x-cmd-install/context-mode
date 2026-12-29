@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1750785,
       "digest": "sha256:d452c9240299760a2fedfa1ee28b48fa2e25bb20ef8dd50e641ca6584f90d7ac",
-      "download_count": 372,
+      "download_count": 494,
       "created_at": "2026-12-25T15:39:13Z",
       "updated_at": "2026-12-25T15:39:14Z",
       "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.25/context-mode.tar.gz"
@@ -78,14 +78,14 @@
   "body": "### Fixes\n- fix(project): keep each registered worktree root by its realpath, so Windows lists it once\n- fix(search): leave stored files a Read deny rule covers out of ctx_search and ctx_resume, and refuse a search that names one\n- fix(project): contain tool paths to the worktree and the registered worktrees, not every folder next to the repo\n- fix(policy): WebFetch deny and ask rules apply to ctx_index(url) in the hook and the tool, and to every redirect hop\n- fix(tools): ctx_execute, ctx_batch and ctx_index apply the deny and ask rules, read a walked file by its checked real path, and fail closed under REQUIRE_SECURITY\n- fix(policy): Bash rules reach exec, eval, shells fed on stdin, $'...', variables, find -exec, git -c, PowerShell code and run.mjs calls\n- fix(policy): read managed settings first, the started folder's project rules, and fail closed on a bad file under REQUIRE_SECURITY\n- fix(policy): Read rules follow links, read /path from the settings root, fold case on macOS and Windows, take bare tool names and [...] classes\n- fix(pi): tool parameters name no JSON Schema dialect, so a draft-07 Ajv takes the first call (#1649)\n- fix(hooks): a Bash cat of an own instruction file reaches the model whole, as a Read does (#1648)\n- fix(policy): Windows launcher names (mvn.cmd, gradlew.bat, curl.exe) are the same build and curl commands (#1647)\n- fix(server): copilot-cli started in its plugin dir takes COPILOT_SESSION_CWD as the project (#1646)\n- fix(build): Copilot CLI gets its own plugin manifest, so a marketplace install runs as copilot-cli (#1646)\n- fix(doctor): D1 asks the registry npm is configured with (#1645)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |",
   "reactions": {
     "url": "https://api.github.com/repos/mksglu/context-mode/releases/497463185/reactions",
-    "total_count": 8,
-    "+1": 6,
+    "total_count": 11,
+    "+1": 7,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
-    "rocket": 1,
-    "eyes": 1
+    "rocket": 2,
+    "eyes": 2
   }
 }
