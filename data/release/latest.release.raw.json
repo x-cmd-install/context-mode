@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1750785,
       "digest": "sha256:d452c9240299760a2fedfa1ee28b48fa2e25bb20ef8dd50e641ca6584f90d7ac",
-      "download_count": 494,
+      "download_count": 611,
       "created_at": "2026-12-25T15:39:13Z",
       "updated_at": "2026-12-25T15:39:14Z",
       "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.25/context-mode.tar.gz"
