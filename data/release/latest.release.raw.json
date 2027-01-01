@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/mksglu/context-mode/releases/497463185",
-  "assets_url": "https://api.github.com/repos/mksglu/context-mode/releases/497463185/assets",
-  "upload_url": "https://uploads.github.com/repos/mksglu/context-mode/releases/497463185/assets{?name,label}",
-  "html_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.25",
-  "id": 497463185,
+  "url": "https://api.github.com/repos/mksglu/context-mode/releases/505560097",
+  "assets_url": "https://api.github.com/repos/mksglu/context-mode/releases/505560097/assets",
+  "upload_url": "https://uploads.github.com/repos/mksglu/context-mode/releases/505560097/assets{?name,label}",
+  "html_url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.26",
+  "id": 505560097,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDORWiFDM4dpq-R",
-  "tag_name": "v2.2.25",
+  "node_id": "RE_kwDORWiFDM4eIjwh",
+  "tag_name": "v2.2.26",
   "target_commitish": "main",
-  "name": "v2.2.25",
+  "name": "v2.2.26",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-25T15:38:50Z",
-  "updated_at": "2026-12-25T15:39:14Z",
-  "published_at": "2026-12-25T15:39:14Z",
+  "created_at": "2026-12-31T15:59:38Z",
+  "updated_at": "2026-12-31T16:00:01Z",
+  "published_at": "2026-12-31T16:00:01Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/mksglu/context-mode/releases/assets/941362743",
-      "id": 941362743,
-      "node_id": "RA_kwDORWiFDM44HA43",
+      "url": "https://api.github.com/repos/mksglu/context-mode/releases/assets/978921624",
+      "id": 978921624,
+      "node_id": "RA_kwDORWiFDM46WSiY",
       "name": "context-mode.tar.gz",
       "label": "",
       "uploader": {
@@ -65,27 +65,27 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 1750785,
-      "digest": "sha256:d452c9240299760a2fedfa1ee28b48fa2e25bb20ef8dd50e641ca6584f90d7ac",
-      "download_count": 694,
-      "created_at": "2026-12-25T15:39:13Z",
-      "updated_at": "2026-12-25T15:39:14Z",
-      "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.25/context-mode.tar.gz"
+      "size": 1759840,
+      "digest": "sha256:20ca60aef8ac5fef08c3cd87ded98370901bfc3ed8798dc2ebc2feaad2e515a3",
+      "download_count": 56,
+      "created_at": "2026-12-31T16:00:00Z",
+      "updated_at": "2026-12-31T16:00:01Z",
+      "browser_download_url": "https://github.com/mksglu/context-mode/releases/download/v2.2.26/context-mode.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.25",
-  "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.25",
-  "body": "### Fixes\n- fix(project): keep each registered worktree root by its realpath, so Windows lists it once\n- fix(search): leave stored files a Read deny rule covers out of ctx_search and ctx_resume, and refuse a search that names one\n- fix(project): contain tool paths to the worktree and the registered worktrees, not every folder next to the repo\n- fix(policy): WebFetch deny and ask rules apply to ctx_index(url) in the hook and the tool, and to every redirect hop\n- fix(tools): ctx_execute, ctx_batch and ctx_index apply the deny and ask rules, read a walked file by its checked real path, and fail closed under REQUIRE_SECURITY\n- fix(policy): Bash rules reach exec, eval, shells fed on stdin, $'...', variables, find -exec, git -c, PowerShell code and run.mjs calls\n- fix(policy): read managed settings first, the started folder's project rules, and fail closed on a bad file under REQUIRE_SECURITY\n- fix(policy): Read rules follow links, read /path from the settings root, fold case on macOS and Windows, take bare tool names and [...] classes\n- fix(pi): tool parameters name no JSON Schema dialect, so a draft-07 Ajv takes the first call (#1649)\n- fix(hooks): a Bash cat of an own instruction file reaches the model whole, as a Read does (#1648)\n- fix(policy): Windows launcher names (mvn.cmd, gradlew.bat, curl.exe) are the same build and curl commands (#1647)\n- fix(server): copilot-cli started in its plugin dir takes COPILOT_SESSION_CWD as the project (#1646)\n- fix(build): Copilot CLI gets its own plugin manifest, so a marketplace install runs as copilot-cli (#1646)\n- fix(doctor): D1 asks the registry npm is configured with (#1645)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |",
+  "tarball_url": "https://api.github.com/repos/mksglu/context-mode/tarball/v2.2.26",
+  "zipball_url": "https://api.github.com/repos/mksglu/context-mode/zipball/v2.2.26",
+  "body": "### Fixes\n- fix(pi): a nested call (parentToolCallId) returns to its calling tool, so it is not replaced or read-denied (#1674)\n- fix(store): a store newer than this build names the update of this copy, not ctx_doctor (#1671)\n- fix(execute): a job past 600 s can ask for its own timeoutMs, and the TIMEOUT line names that route (#1669)\n- fix(replace): a websearch is cut by what it searched, and the handle hint names only words ctx_search ranks by (#1667, #1668)\n- fix(omp): the state of a bash run costs no output line of the preview and shows once (#1661)\n- fix(omp): a replaced bash preview says when the output is incomplete or the job still runs, in no more bytes (#1661)\n- fix(copilot-cli): D3 reads the enabled Marketplace copy and ctx_upgrade names Copilot's own update (#1664, #1665)\n- fix(omp): a read of skill://<name> or a Markdown file in it reaches the model whole (#1662)\n- fix(search): a source indexed by a link name is out of ctx_search and ctx_resume once a Read deny rule covers its target\n- fix(setup): setup --remove names each own key it kept after a user edit, with the host's remove command (#1655)\n- fix(store): the dead-project sweep keeps a folder with no context.db and makes no store there (#1656)\n- fix(setup): a host command that exits 127 is a missing host, SKIPPED with its line (#1653)\n- fix(doctor): D3 takes the server.mjs a host entry names when another bundle serves the doctor (#1654)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |",
   "reactions": {
-    "url": "https://api.github.com/repos/mksglu/context-mode/releases/497463185/reactions",
-    "total_count": 11,
-    "+1": 7,
+    "url": "https://api.github.com/repos/mksglu/context-mode/releases/505560097/reactions",
+    "total_count": 2,
+    "+1": 1,
     "-1": 0,
     "laugh": 0,
-    "hooray": 0,
+    "hooray": 1,
     "confused": 0,
     "heart": 0,
-    "rocket": 2,
-    "eyes": 2
+    "rocket": 0,
+    "eyes": 0
   }
 }
