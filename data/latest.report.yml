@@ -2,106 +2,106 @@ about:
   description: "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
   license: NOASSERTION
   homepage: https://contextmode.ai/engine
-  head: 697b309
+  head: 00e6ded
   archived: false
   latestVersion: "v2.2.26"
   latestRelease: "v2.2.26"
   latestPrerelease: "v2.0.0-next.40"
-  collectedAt: 2027-01-01T05:46:55Z
+  collectedAt: 2027-01-02T05:13:23Z
 timeline:
   created: 2026-02-23
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-31
   lastRelease: 2026-12-31
   lastPrerelease: 2026-11-04
 popularity:
-  star: 45481
+  star: 45664
   watcher: 136
-  fork: 2990
+  fork: 3005
   release: 268
   contributor: 115
   pullRequest: 0
-  issue: 964
+  issue: 971
 language:
-  JavaScript: 12223300
-  TypeScript: 1868741
+  JavaScript: 12240458
+  TypeScript: 1877144
   HTML: 487085
   Python: 1804
-totalBytes: 14580930
+totalBytes: 14606491
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 22
     mergedPR: 0
     openPR: 0
-    closedIssue: 191
-    openIssue: 44
-    commit: 533
+    closedIssue: 185
+    openIssue: 50
+    commit: 550
   last60d:
-    since: 2026-11-02
-    release: 53
+    since: 2026-11-03
+    release: 48
     mergedPR: 0
     openPR: 0
-    closedIssue: 320
-    openIssue: 51
-    commit: 970
+    closedIssue: 321
+    openIssue: 57
+    commit: 987
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 73
     mergedPR: 0
     openPR: 0
-    closedIssue: 333
-    openIssue: 51
-    commit: 2951
+    closedIssue: 328
+    openIssue: 57
+    commit: 2968
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 73
     mergedPR: 0
     openPR: 0
-    closedIssue: 493
-    openIssue: 51
-    commit: 3095
+    closedIssue: 492
+    openIssue: 57
+    commit: 3112
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
     mergedPR: 0
     openPR: 0
-    closedIssue: 913
-    openIssue: 51
-    commit: 4995
+    closedIssue: 914
+    openIssue: 57
+    commit: 5012
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 0
     openPR: 0
-    closedIssue: 913
-    openIssue: 51
-    commit: 5368
+    closedIssue: 914
+    openIssue: 57
+    commit: 5385
 total:
   release: 268
   mergedPR: 0
   openPR: 0
-  closedIssue: 913
-  openIssue: 51
-  commit: 5368
+  closedIssue: 914
+  openIssue: 57
+  commit: 5385
 ---
 path: /home/runner/.x-repo/github.com/mksglu/context-mode
-collectedAt: 2027-01-01T05:47:04Z
+collectedAt: 2027-01-02T05:13:32Z
 loc:
   JavaScript:
-    code: 255799
-    comments: 10594
-    blanks: 6812
+    code: 256001
+    comments: 10621
+    blanks: 6819
     files: 199
   Json:
-    code: 93962
+    code: 93970
     comments: 0
     blanks: 64
     files: 255
   TypeScript:
-    code: 26372
-    comments: 5361
-    blanks: 2500
+    code: 26458
+    comments: 5392
+    blanks: 2503
     files: 143
   Html:
     code: 8518
@@ -125,7 +125,7 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 17485
+    comments: 17492
     blanks: 5572
     files: 162
   Text:
@@ -134,11 +134,11 @@ loc:
     blanks: 1268
     files: 34
 total:
-  code: 386888
-  comments: 45527
-  blanks: 17220
+  code: 387184
+  comments: 45592
+  blanks: 17230
   files: 813
 ---
 
 ---
-{"id":505560097,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORWiFDM4eIjwh","tag_name":"v2.2.26","target_commitish":"main","name":"v2.2.26","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T15:59:38Z","updated_at":"2026-12-31T16:00:01Z","published_at":"2026-12-31T16:00:01Z","assets":[{"id":978921624,"node_id":"RA_kwDORWiFDM46WSiY","name":"context-mode.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":1759840,"digest":"sha256:20ca60aef8ac5fef08c3cd87ded98370901bfc3ed8798dc2ebc2feaad2e515a3","download_count":56,"created_at":"2026-12-31T16:00:00Z","updated_at":"2026-12-31T16:00:01Z"}],"body":"### Fixes\n- fix(pi): a nested call (parentToolCallId) returns to its calling tool, so it is not replaced or read-denied (#1674)\n- fix(store): a store newer than this build names the update of this copy, not ctx_doctor (#1671)\n- fix(execute): a job past 600 s can ask for its own timeoutMs, and the TIMEOUT line names that route (#1669)\n- fix(replace): a websearch is cut by what it searched, and the handle hint names only words ctx_search ranks by (#1667, #1668)\n- fix(omp): the state of a bash run costs no output line of the preview and shows once (#1661)\n- fix(omp): a replaced bash preview says when the output is incomplete or the job still runs, in no more bytes (#1661)\n- fix(copilot-cli): D3 reads the enabled Marketplace copy and ctx_upgrade names Copilot's own update (#1664, #1665)\n- fix(omp): a read of skill://<name> or a Markdown file in it reaches the model whole (#1662)\n- fix(search): a source indexed by a link name is out of ctx_search and ctx_resume once a Read deny rule covers its target\n- fix(setup): setup --remove names each own key it kept after a user edit, with the host's remove command (#1655)\n- fix(store): the dead-project sweep keeps a folder with no context.db and makes no store there (#1656)\n- fix(setup): a host command that exits 127 is a missing host, SKIPPED with its line (#1653)\n- fix(doctor): D3 takes the server.mjs a host entry names when another bundle serves the doctor (#1654)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |","reactions":{"total_count":2,"+1":1,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":505560097,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORWiFDM4eIjwh","tag_name":"v2.2.26","target_commitish":"main","name":"v2.2.26","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T15:59:38Z","updated_at":"2026-12-31T16:00:01Z","published_at":"2026-12-31T16:00:01Z","assets":[{"id":978921624,"node_id":"RA_kwDORWiFDM46WSiY","name":"context-mode.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":1759840,"digest":"sha256:20ca60aef8ac5fef08c3cd87ded98370901bfc3ed8798dc2ebc2feaad2e515a3","download_count":201,"created_at":"2026-12-31T16:00:00Z","updated_at":"2026-12-31T16:00:01Z"}],"body":"### Fixes\n- fix(pi): a nested call (parentToolCallId) returns to its calling tool, so it is not replaced or read-denied (#1674)\n- fix(store): a store newer than this build names the update of this copy, not ctx_doctor (#1671)\n- fix(execute): a job past 600 s can ask for its own timeoutMs, and the TIMEOUT line names that route (#1669)\n- fix(replace): a websearch is cut by what it searched, and the handle hint names only words ctx_search ranks by (#1667, #1668)\n- fix(omp): the state of a bash run costs no output line of the preview and shows once (#1661)\n- fix(omp): a replaced bash preview says when the output is incomplete or the job still runs, in no more bytes (#1661)\n- fix(copilot-cli): D3 reads the enabled Marketplace copy and ctx_upgrade names Copilot's own update (#1664, #1665)\n- fix(omp): a read of skill://<name> or a Markdown file in it reaches the model whole (#1662)\n- fix(search): a source indexed by a link name is out of ctx_search and ctx_resume once a Read deny rule covers its target\n- fix(setup): setup --remove names each own key it kept after a user edit, with the host's remove command (#1655)\n- fix(store): the dead-project sweep keeps a folder with no context.db and makes no store there (#1656)\n- fix(setup): a host command that exits 127 is a missing host, SKIPPED with its line (#1653)\n- fix(doctor): D3 takes the server.mjs a host entry names when another bundle serves the doctor (#1654)\n\n### Who gets this\n\nOne version on both channels: the release commit on main (GitHub) and npm.\n\n| Agent | Channel | Update with |\n|---|---|---|\n| Claude Code | GitHub | `claude plugin update context-mode@context-mode` |\n| Codex | GitHub, npm for the hook trust step after each update | `codex plugin marketplace upgrade context-mode` |\n| Gemini CLI | GitHub | `gemini extensions update context-mode` |\n| Qwen Code | GitHub | `qwen extensions update context-mode` |\n| Copilot CLI | npm | `context-mode upgrade` |\n| VS Code (Copilot) | npm | `context-mode upgrade` |\n| Kiro | npm | `context-mode upgrade` |\n| ZCode | GitHub | `zcode plugins update context-mode@context-mode` |\n| Pi | npm | `pi update --extensions` |\n| OpenCode | npm | `opencode plugin update                           # OpenCode 2; opencode plugin context-mode --global --force    # OpenCode 1.19` |\n| OMP | npm | `omp plugin upgrade context-mode` |","reactions":{"total_count":3,"+1":2,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":0,"eyes":0}}
